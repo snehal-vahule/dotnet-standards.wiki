@@ -1,5 +1,5 @@
  ## Linting tools
-1. > StyleCop
+1. >
 1. > Resharper
 1. > Roslyn
 1. > Sonar
