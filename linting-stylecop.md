@@ -7,3 +7,4 @@
 - any configuration details
 
 ## Benifits of using stypecop
+
