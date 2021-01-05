@@ -1,10 +1,10 @@
 # Integration Testing
 
 ## Standards
-- _any mandatory standards to be followed_
+- [TODO] _any mandatory standards to be followed_
 
 ## Setup / Configuration
-- _any required setup or configuration to setup integration tests_
+- [TODO] _any required setup or configuration to setup integration tests_
 
 ## Benifits of Integration Testing
 - It makes sure that integrated modules work properly as intended
