@@ -19,7 +19,7 @@
 ***
 
 ## Repositories
-1. > Branch policies
+1. > [Branch policies](branch-policies)
 1. > Pull request strategies
 1. > Code reviews
 ***
