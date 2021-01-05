@@ -1,6 +1,6 @@
  ## Linting tools
 1. >[Stylecop](Stylecop)
-1. > Resharper
+1. > [Resharper](linting-resharper)
 1. > Roslyn
 1. > Sonar
 ***
