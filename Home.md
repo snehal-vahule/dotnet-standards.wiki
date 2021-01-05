@@ -21,7 +21,7 @@
 ## Repositories
 1. > [Branch policies](branch-policies)
 1. > Pull request strategies
-1. > Code reviews
+1. > [Code reviews](code-reviews)
 ***
 ## Build pipelines
 1. > Sonarqube gateway
