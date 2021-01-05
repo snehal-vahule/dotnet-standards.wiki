@@ -6,6 +6,7 @@
 > > - [Basic Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 > > - [Authentication & Authorisation](https://nhsd-confluence.digital.nhs.uk/display/NHSUK1/System+Security)
 > > - [Security](https://nhsd-confluence.digital.nhs.uk/display/NHSUK1/System+Security)
+> > - [frontend Coding standards](https://service-manual.nhs.uk/)
 > - Test Coverage
 > > - [Unit Tests](unit-tests)
 > > - [Integration Test](integration-test)
