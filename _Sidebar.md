@@ -6,3 +6,29 @@
 > > - [Basic Coding Standards](https://www.dofactory.com/reference/csharp-coding-standards)
 > > - [Authentication & Authorisation](https://nhsd-confluence.digital.nhs.uk/display/NHSUK1/System+Security)
 > > - [Security](https://nhsd-confluence.digital.nhs.uk/display/NHSUK1/System+Security)
+> - Test Coverage
+> > - [Unit Tests](unit-tests)
+> > - [Integration Test](integration-test)
+> > - [Acceptance Test](acceptance-test)
+> > - [SonarQube Metrics](sonar-metrics)
+> - Azure Repositories
+> > - [Branch Poicies](branch-policies)
+> > - [Pull request strategies](pull-request-strategies)
+> > - [Code review strategies](code-review-strategies)
+> - Build Pipelines
+> > - [Sonaqube Gateway](sonarqube-gateway)
+> > - [Test Coverage Report](test-coverage-report)
+> - Release Pipelines
+> > - [App Setting Configurations](app-setting-config)
+> > - [Using Key-Vaults](key-vaults)
+> > - [Deplyments to Regions](region-deployments)
+> > - [Multiple Deployment Strategies]()
+> > - [Release Versioning](release-versioning)
+> - Alerts & Monitoring
+> > - [Application Insight Logging](application-insight)
+> > - [Splunk Logging](splunk-logging)
+> > - [Pingdom Alerts](pingdom-alerts)
+> - Project Dashboard
+> - IoC Pipelines
+> - documentation
+> > - [Run Book](run-book)
