@@ -12,7 +12,7 @@
 ***
 
 ## Test coverage
-1. > Unit tests
+1. > [Unit tests](unit-tests)
 1. > Integration tests
 1. > Acceptance tests
 1. > Sonarqube metrics
