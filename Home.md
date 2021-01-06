@@ -8,7 +8,7 @@ Standardization promotes productivity by eliminating inefficiency. This is the r
 - SDMT should make sure all the dotnet projects adheres to these standards.
 - SDMT should have regular audits for dotnet projects.
 - Any project not following the defined standards should make it a priority to make it upto date.
-- This dotnet standards is a living document and SDMT should maintain it.
+- This is a living document and SDMT should update/maintain it regularly.
 - New employees should go through this documentation as a part of induction.
 
 ### Benefits of coding standards:
