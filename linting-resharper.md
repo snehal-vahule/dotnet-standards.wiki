@@ -1,10 +1,10 @@
 # Resharper
 
 ## Standards
-- resharper version 
-- settings
+- [TODO] _settings_
 
 ## Setup / Configuration
+- [Installation Guide](https://www.jetbrains.com/help/resharper/Installation_Guide.html#admin)
 - Steps to configure resharper
 
 ## Benifits of using resharper
