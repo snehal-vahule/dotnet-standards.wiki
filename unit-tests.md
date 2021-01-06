@@ -2,8 +2,8 @@
 
 ## Standards
 - Test driven development approach should be followed when possible.
-- use nunit for .net projects
 - All projects should have 80% unit test coverage
+- Use nunit for .net projects
 
 ## Setup / Configuration
  - nunit 
