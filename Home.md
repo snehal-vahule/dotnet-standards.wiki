@@ -1,46 +1,15 @@
- ## Linting tools
-1. >[Stylecop](Stylecop)
-1. > [Resharper](linting-resharper)
-1. > Roslyn
-1. > Sonar
-***
+# NHS UK - Software Development
+## Dotnet coding standards
 
-## Coding Standards
-1. > [Basic coding standards](https://www.dofactory.com/reference/csharp-coding-standards)
-2. > [Authentication & Authorisation](https://nhsd-confluence.digital.nhs.uk/display/NHSUK1/System+Security)
-3. >[Security](https://nhsd-confluence.digital.nhs.uk/display/NHSUK1/System+Security)
-***
+A coding standard ensures that all developers writing the code in a particular language write according to the guidelines specified. This makes the code easy to understand and provides consistency in the code. One of the most essential factors in a software system is the consistency of the coding standard.
 
-## Test coverage
-1. > [Unit tests](unit-tests)
-1. > Integration tests
-1. > Acceptance tests
-1. > Sonarqube metrics
-***
+Standardization promotes productivity by eliminating inefficiency. This is the result of eliminating ambiguity and providing quality control: tasks are completed in a more efficient manner, and there are fewer quality control issues from tasks that were not completed correctly the first time around.
 
-## Repositories
-1. > [Branch policies](branch-policies)
-1. > Pull request strategies
-1. > [Code reviews](code-reviews)
-***
-## Build pipelines
-1. > Sonarqube gateway
-2. > Test coverage report
-***
-## Release pipelines
-1. > App setting configurations
-2. > Key vaults
-3. > Regions 
-4. > Handling multiple deployments
-5. > Release versioning 
-***
-## Logging
-1. > Application Insight
-2. > Splunk
-***
-## Alerts and Monitoring
-1. > Pingdom alerts
-***
-## Project Dashboard
-***
-## IoC pipelines
+### Benefits of coding standards:
+-  Increases Efficiency
+-  Minimize the Risk of Project Failure
+-  Reduces Complexity
+-  Maintenance becomes easy
+-  Correction of bugs
+-  Provides comprehensive view
+- Cost saving in long run
