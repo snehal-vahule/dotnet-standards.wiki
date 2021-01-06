@@ -2,6 +2,7 @@
 
 ## Standards
 - [TODO] _Any standards that needs to be followed by all projects_
+- Acceptance tests must be configures in release pipelines so that each deployment will run automated acceptance tests.
 
 ## Setup / Configuration
 - [TODO] _Any required setup to configure acceptance testing in build/deployment pipelines_
