@@ -3,8 +3,11 @@
 SonarQube® is an automatic code review tool to detect bugs, vulnerabilities, and code smells in your code. It can integrate with your existing workflow to enable continuous code inspection across your project branches and pull requests.
 
 ## Standards
-- it is mandatory to configure each dotnet project on sonarqube which predefined quality gates.
-- Quality Gate should 
+- It is mandatory to configure each dotnet project on sonarqube which predefined quality gates [link](http://sonar.nhschoices.net/).
+- Quality Gate should have following settings
+> > - 80% Unit test coverage 
+> > - 0 Bugs
+> > - 0 code smells
 
 ## Benifits of SonarQube
 
