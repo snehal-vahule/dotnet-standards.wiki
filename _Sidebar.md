@@ -12,7 +12,8 @@
 > > - [Integration Test](integration-test)
 > > - [Acceptance Test](acceptance-test)
 > > - [SonarQube Metrics](sonar-metrics)
-> - Azure Repositories
+> - Azure DevOps 
+> > Repositories
 > > - [Branch Poicies](branch-policies)
 > > - [Pull request strategies](pull-request-strategies)
 > > - [Code review strategies](code-review-strategies)
