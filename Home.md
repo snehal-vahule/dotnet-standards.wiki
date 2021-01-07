@@ -12,9 +12,9 @@ Standardization promotes productivity by eliminating inefficiency. This is the r
 - New employees should go through this documentation as a part of induction.
 
 ### Benefits of coding standards:
--  Increases Efficiency
--  Minimize the Risk of Project Failure
--  Reduces Complexity
+-  Increases efficiency
+-  Minimize the risk of project failure
+-  Reduces complexity
 -  Maintenance becomes easy
 -  Early correction of bugs
 -  Provides comprehensive view
