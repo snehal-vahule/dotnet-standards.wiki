@@ -16,7 +16,7 @@ Standardization promotes productivity by eliminating inefficiency. This is the r
 -  Minimize the Risk of Project Failure
 -  Reduces Complexity
 -  Maintenance becomes easy
--  Correction of bugs
+-  Early correction of bugs
 -  Provides comprehensive view
-- Cost saving in long run
+-  Cost saving in long run
 
