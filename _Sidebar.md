@@ -30,8 +30,8 @@
 > > - [Application Insight Logging](application-insight)
 > > - [Splunk Logging](splunk-logging)
 > > - [Pingdom Alerts](pingdom-alerts)
-> - Project Dashboard
-> - IoC Pipelines
+> - [Project Dashboard](project-dashboard)
+> - [IoC Pipelines](terraform-modules)
 > - documentation
 > > - [Run Book](run-book)
 > > - [Confluence](confluence)
