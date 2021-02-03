@@ -12,6 +12,11 @@
 > > - [Integration Test](integration-test)
 > > - [Acceptance Test](acceptance-test)
 > > - [SonarQube Metrics](sonar-metrics)
+> - Legacy Applications
+> > - [Legacy Applications](legacy-applications)
+> - Documentation
+> > - [Run Book](run-book)
+> > - [Confluence](confluence)
 > - Azure DevOps 
 > > Repositories
 > > - [Branch Poicies](branch-policies)
@@ -33,8 +38,3 @@
 > - [Project Dashboard](project-dashboard)
 > - [IoC Pipelines](terraform-modules)
 > - [Data Factory](data-factory)
-> - Legacy Applications
-> > - [Legacy Applications](legacy-applications)
-> - Documentation
-> > - [Run Book](run-book)
-> > - [Confluence](confluence)
