@@ -32,6 +32,9 @@
 > > - [Pingdom Alerts](pingdom-alerts)
 > - [Project Dashboard](project-dashboard)
 > - [IoC Pipelines](terraform-modules)
-> - documentation
+> - [Data Factory](data-factory)
+> - Legacy Applications
+> > - [Legacy Applications](legacy-applications)
+> - Documentation
 > > - [Run Book](run-book)
 > > - [Confluence](confluence)
